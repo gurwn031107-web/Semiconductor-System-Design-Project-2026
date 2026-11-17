@@ -11,7 +11,8 @@ Verilog 기초 회로부터 Basys-3 주변장치(UART, FIFO, 센서), RV32I CPU�
 | [`2026_System_Verilog_Project`](2026_System_Verilog_Project) | CPU / SoC 설계 | Dedicated CPU, RV32I Single-cycle → Multi-cycle, APB Master + RAM / GPI / GPO / GPIO | SystemVerilog, Vivado, VCS, Verdi |
 | [`2026_UVM_Project`](2026_UVM_Project) | 기능 검증 | SV 클래스 테스트벤치, OOP, Adder / Counter / RAM UVM, FIFO 커버리지 | SystemVerilog, UVM 1.2, VCS |
 
-> 이 과정을 바탕으로 한 팀 프로젝트: [RV32I Multi-Cycle CPU + UVM](https://github.com/gurwn031107-web/proj_rv32i_multi_cycle_cpu)
+> 이 과정을 바탕으로 한 팀 프로젝트: [RV32I Multi-Cycle CPU + UVM](https://github.com/gurwn031107-web/proj_rv32i_multi_cycle_cpu)  
+> 따로 정리한 프로젝트 저장소: [FPGA UART 센서 통합 시스템](https://github.com/gurwn031107-web/fpga-uart-sensor-integrated-system), [FPGA 스톱워치 / 시계와 UART](https://github.com/gurwn031107-web/fpga-uart-stopwatch-watch), [RV32I Single Cycle CPU](https://github.com/gurwn031107-web/riscv-rv32i-singlecycle-cpu), [SystemVerilog / UVM Verification](https://github.com/gurwn031107-web/systemverilog-uvm-verification)
 
 ## 2026_Verilog_Project
 
