@@ -41,7 +41,7 @@ Verilog 기초 회로부터 Basys-3 주변장치(UART, FIFO, 센서), RV32I CPU�
 |---|---|
 | `01_dedicated_cpu` | 레지스터 파일 + ALU 데이터패스와 FSM 제어기로 구성한 전용 프로세서 |
 | `02_dedicated_counter_cpu` | 레지스터, MUX, ALU, 비교기로 0 ~ 10 카운터를 수행하는 전용 프로세서 |
-| `03_rv32i_single_cycle` | RV32I 싱글사이클: R / I / S / L / B / U(LUI, AUIPC) / J(JAL, JALR) 명령, WB MUX, ROM 통합 테스트, 점프, U-type 테스트벤치 |
+| `03_rv32i_single_cycle` | RV32I 싱글사이클: R / I / S / L / B / U(LUI, AUIPC) / J(JAL, JALR) 명령, WB MUX, ROM 통합 테스트, 점프, U-type 테스트벤치, [스케매틱](2026_System_Verilog_Project/03_rv32i_single_cycle/docs/rv32i_single_cycle_schematic.png) |
 | `04_rv32i_multi_cycle` | 싱글사이클을 멀티사이클로 변환 (`FETCH → DECODE → EXECUTE → MEM → WB`), 자동 검사 테스트벤치, Vivado 프로젝트 생성 Tcl |
 | `05_apb_master` | APB Master 단계별 확장: 단일 슬레이브 → 5개 → UART 포함 → 7개 슬레이브 |
 | `06_rv32i_multicycle_apb` | 멀티사이클 CPU + APB Master, APB RAM / GPI / GPO / GPIO 슬레이브, R/I-Type UVM 테스트벤치 |
